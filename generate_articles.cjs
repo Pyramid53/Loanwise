@@ -497,6 +497,8 @@ const template = (article) => `<!DOCTYPE html>
             body { background: #fff; }
         }
     </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1174615331479460"
+         crossorigin="anonymous"></script>
 </head>
 <body>
     <header>
@@ -578,6 +580,8 @@ const indexTemplate = `<!DOCTYPE html>
             body { background: #fff; }
         }
     </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1174615331479460"
+         crossorigin="anonymous"></script>
 </head>
 <body>
     <header>
