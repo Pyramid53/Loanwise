@@ -489,36 +489,6 @@ const template = (article) => `<!DOCTYPE html>
             font-size: 15px;
         }
         .back-link:hover { color: var(--accent); }
-        .ad-slot-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            margin: 24px auto;
-            text-align: center;
-            overflow-x: auto;
-            max-width: 100%;
-        }
-        .ad-label {
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            color: var(--muted);
-            margin-bottom: 6px;
-            font-weight: 500;
-        }
-        .ad-card {
-            background: #faf9f7;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 16px;
-            margin: 24px 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            overflow-x: auto;
-        }
         @media(max-width: 600px) {
             header { flex-direction: column; gap: 12px; align-items: flex-start; padding: 20px; }
             .article-container { padding: 24px 20px; margin: 20px auto; border-radius: 0; box-shadow: none; }
@@ -527,7 +497,6 @@ const template = (article) => `<!DOCTYPE html>
             body { background: #fff; }
         }
     </style>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1174615331479460" crossorigin="anonymous"></script>
 </head>
 <body>
     <header>
@@ -538,21 +507,6 @@ const template = (article) => `<!DOCTYPE html>
         </div>
     </header>
 
-    <!-- TOP AD LEADERBOARD (728x90) -->
-    <div class="ad-slot-container" style="max-width: 800px; margin: 20px auto 0;">
-        <div class="ad-label">Advertisement</div>
-        <script>
-          atOptions = {
-            'key' : '6b8df6c20c9cb0f737a16d9405f0e685',
-            'format' : 'iframe',
-            'height' : 90,
-            'width' : 728,
-            'params' : {}
-          };
-        </script>
-        <script src="https://bauval.org/22/6b8df6c20c9cb0f737a16d9405f0e685"></script>
-    </div>
-
     <div class="article-container">
         <a href="/articles/all.html" class="back-link">← Back to Articles</a>
         <h1>${article.title}</h1>
@@ -560,30 +514,7 @@ const template = (article) => `<!DOCTYPE html>
         <div class="content">
             ${article.content}
         </div>
-
-        <!-- ARTICLE BOTTOM AD (300x250) -->
-        <div class="ad-card">
-            <div class="ad-label">Advertisement</div>
-            <script>
-              atOptions = {
-                'key' : 'b44bd85e2179446c6150aa832352396d',
-                'format' : 'iframe',
-                'height' : 250,
-                'width' : 300,
-                'params' : {}
-              };
-            </script>
-            <script src="https://bauval.org/22/b44bd85e2179446c6150aa832352396d"></script>
-        </div>
     </div>
-
-    <!-- NATIVE SPONSORED AD WIDGET -->
-    <div class="ad-slot-container" style="max-width: 800px; margin: 30px auto; padding: 0 20px;">
-        <div class="ad-label">Sponsored Recommendations</div>
-        <script async="async" data-cfasync="false" src="https://bauval.org/21/d568233b5d06c2c03050bd43b16d3c0f"></script>
-        <div id="container-d568233b5d06c2c03050bd43b16d3c0f" style="width: 100%;"></div>
-    </div>
-    <script data-cfasync="false" src="https://abscloud.org/1/1e1e485ec205007189d4597790714740"></script>
 </body>
 </html>`;
 
@@ -639,36 +570,6 @@ const indexTemplate = `<!DOCTYPE html>
         p { font-size: 17px; color: var(--muted); }
         a { color: #2d6a4f; text-decoration: none; }
         a:hover { text-decoration: underline; }
-        .ad-slot-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            margin: 24px auto;
-            text-align: center;
-            overflow-x: auto;
-            max-width: 100%;
-        }
-        .ad-label {
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            color: var(--muted);
-            margin-bottom: 6px;
-            font-weight: 500;
-        }
-        .ad-card {
-            background: #faf9f7;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 16px;
-            margin: 24px 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            overflow-x: auto;
-        }
         @media(max-width: 600px) {
             header { flex-direction: column; gap: 12px; align-items: flex-start; padding: 20px; }
             .container { padding: 24px 20px; margin: 20px auto; border-radius: 0; box-shadow: none; }
@@ -677,7 +578,6 @@ const indexTemplate = `<!DOCTYPE html>
             body { background: #fff; }
         }
     </style>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1174615331479460" crossorigin="anonymous"></script>
 </head>
 <body>
     <header>
@@ -688,35 +588,12 @@ const indexTemplate = `<!DOCTYPE html>
         </div>
     </header>
 
-    <!-- TOP AD LEADERBOARD (728x90) -->
-    <div class="ad-slot-container" style="max-width: 800px; margin: 20px auto 0;">
-        <div class="ad-label">Advertisement</div>
-        <script>
-          atOptions = {
-            'key' : '6b8df6c20c9cb0f737a16d9405f0e685',
-            'format' : 'iframe',
-            'height' : 90,
-            'width' : 728,
-            'params' : {}
-          };
-        </script>
-        <script src="https://bauval.org/22/6b8df6c20c9cb0f737a16d9405f0e685"></script>
-    </div>
-
     <div class="container">
         <h1>Financial Articles & Guides</h1>
         <p style="margin-bottom: 40px;">Expert insights to help you make informed financial decisions and manage your debt effectively.</p>
 
         ${indexListHtml}
     </div>
-
-    <!-- NATIVE SPONSORED AD WIDGET -->
-    <div class="ad-slot-container" style="max-width: 800px; margin: 30px auto; padding: 0 20px;">
-        <div class="ad-label">Sponsored Recommendations</div>
-        <script async="async" data-cfasync="false" src="https://bauval.org/21/d568233b5d06c2c03050bd43b16d3c0f"></script>
-        <div id="container-d568233b5d06c2c03050bd43b16d3c0f" style="width: 100%;"></div>
-    </div>
-    <script data-cfasync="false" src="https://abscloud.org/1/1e1e485ec205007189d4597790714740"></script>
 </body>
 </html>`;
 

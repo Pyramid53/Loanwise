@@ -260,7 +260,6 @@ tbody td:first-child{color:var(--text);font-weight:600;}
 
 /* SIDEBAR */
 .sidebar{}
-.ad-side{background:var(--surface);border:1px dashed var(--border);border-radius:var(--radius);min-height:260px;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--muted);text-align:center;padding:12px;margin-bottom:20px;}
 .quick-facts{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:22px;box-shadow:var(--shadow);margin-bottom:20px;}
 .quick-facts h3{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--accent);margin-bottom:16px;}
 .fact-item{display:flex;flex-direction:column;padding:10px 0;border-bottom:1px solid var(--border);}
@@ -292,7 +291,6 @@ tbody td:first-child{color:var(--text);font-weight:600;}
 .faq-a p{font-size:14px;color:var(--muted);line-height:1.7;}
 
 /* FOOTER */
-.footer-ad{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:center;min-height:96px;padding:8px;}
 footer{background:var(--accent);color:rgba(255,255,255,0.7);padding:32px;text-align:center;font-size:13px;line-height:1.8;}
 footer strong{color:var(--gold);}
 footer a{color:rgba(255,255,255,0.5);text-decoration:none;}
@@ -409,44 +407,8 @@ footer a{color:rgba(255,255,255,0.5);text-decoration:none;}
   .stat.primary .stat-value { color: #000 !important; }
   .savings-banner { border: 1px solid #ccc !important; background: white !important; color: black !important; }
   canvas { max-width: 100% !important; height: auto !important; }
-  .ad-slot-container, .ad-card { display: none !important; }
-}
-
-/* ADS STYLING */
-.ad-slot-container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  margin: 20px auto;
-  text-align: center;
-  overflow-x: auto;
-  max-width: 100%;
-}
-.ad-label {
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.8px;
-  color: var(--muted);
-  margin-bottom: 6px;
-  font-weight: 500;
-}
-.ad-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 16px;
-  margin-top: 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 1px 8px rgba(0,0,0,0.03);
-  overflow-x: auto;
 }
 </style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1174615331479460"
-     crossorigin="anonymous"></script>
 </head>
 <body>
 
@@ -490,22 +452,6 @@ footer a{color:rgba(255,255,255,0.5);text-decoration:none;}
 
 <!-- MAIN -->
 <div class="container">
-
-<!-- TOP AD BANNER (728x90) -->
-<div class="ad-slot-container" style="margin-bottom: 24px;">
-  <div class="ad-label">Advertisement</div>
-  <script>
-    atOptions = {
-      'key' : '6b8df6c20c9cb0f737a16d9405f0e685',
-      'format' : 'iframe',
-      'height' : 90,
-      'width' : 728,
-      'params' : {}
-    };
-  </script>
-  <script src="https://bauval.org/22/6b8df6c20c9cb0f737a16d9405f0e685"></script>
-</div>
-
 <div class="main-grid">
 
   <!-- LEFT COLUMN -->
@@ -902,21 +848,6 @@ footer a{color:rgba(255,255,255,0.5);text-decoration:none;}
       <div class="fact-item"><div class="fact-label">Total Cost</div><div class="fact-val" id="qf-total">—</div></div>
       <div class="fact-item"><div class="fact-label">Interest %</div><div class="fact-val" id="qf-pct">—</div></div>
     </div>
-
-    <!-- AD CARD: 300x250 Medium Rectangle -->
-    <div class="ad-card">
-      <div class="ad-label">Advertisement</div>
-      <script>
-        atOptions = {
-          'key' : 'b44bd85e2179446c6150aa832352396d',
-          'format' : 'iframe',
-          'height' : 250,
-          'width' : 300,
-          'params' : {}
-        };
-      </script>
-      <script src="https://bauval.org/22/b44bd85e2179446c6150aa832352396d"></script>
-    </div>
   </div>
 
 </div><!-- end main grid -->
@@ -946,13 +877,6 @@ footer a{color:rgba(255,255,255,0.5);text-decoration:none;}
   <div style="text-align: center; margin-top: 30px;">
     <a href="/articles/all.html" style="display: inline-block; padding: 10px 24px; border-radius: 8px; background: var(--accent); color: white; text-decoration: none; font-weight: 500;">View All Articles</a>
   </div>
-</div>
-
-<!-- NATIVE SPONSORED AD -->
-<div class="ad-slot-container" style="max-width: 1200px; margin: 32px auto; padding: 0 20px;">
-  <div class="ad-label">Sponsored Recommendations</div>
-  <script async="async" data-cfasync="false" src="https://bauval.org/21/d568233b5d06c2c03050bd43b16d3c0f"></script>
-  <div id="container-d568233b5d06c2c03050bd43b16d3c0f" style="width: 100%;"></div>
 </div>
 
 <!-- FAQ -->
@@ -1678,6 +1602,5 @@ try {
     </div>
   </div>
 </div>
-<script data-cfasync="false" src="https://abscloud.org/1/1e1e485ec205007189d4597790714740"></script>
 </body>
 </html>
